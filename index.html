@@ -87,6 +87,7 @@
         <script>document.querySelector('button').addEventListener('click',()=>{
             travel('intro','ocean')
             document.querySelector('aside.inventory').style.display='block'
+            window.addEventListener("beforeunload", (e)=>{event.preventDefault();event.returnValue = true;})
         })</script>
     </div>
     <aside class="inventory" style="display:none">
